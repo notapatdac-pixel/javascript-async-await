@@ -33,3 +33,12 @@ let getJohnOrders = () => {
 };
 
 // Start coding here
+const onSuccess = (data) => {
+  console.log(data); 
+  return getJohnOrders();
+};
+
+const onOrder= (order) => {
+  console.log(order); 
+};
+getJohnProfile().then(onSuccess).then(onOrder);
