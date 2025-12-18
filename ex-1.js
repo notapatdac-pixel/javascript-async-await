@@ -14,3 +14,7 @@ let getJohnProfile = () => {
   });
 };
 // Start coding here
+const onSuccess = (profile) => {
+  console.log(profile);
+};
+getJohnProfile().then(onSuccess);
